@@ -1,0 +1,113 @@
+
+
+#board {
+    display: inline-block;
+    border: 5px solid navy;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5);
+    margin-top: 20px;
+}
+
+.row {
+    display: flex;
+}
+
+
+
+.cell {
+    width: 60px;
+    height: 60px;
+    border: 2px solid navy;
+    text-align: center;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightblue;
+    transition: background-color 0.3s ease;
+    /* border-radius: 5px; */
+}
+
+.cell:hover {
+    background-color: deepskyblue;
+    cursor: pointer;
+}
+
+button {
+    font-size: 24px;
+    padding: 15px 30px;
+    margin: 10px;
+    background-color: navy;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: royalblue;
+    transform: scale(1.1);
+}
+
+#buttons-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+body {
+    background: lightblue;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-image: url(./תמונות/Leonardo_Phoenix_09_A_vast_serene_ocean_stretches_out_in_every_2.jpg);
+    color: white;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 50px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+
+.games{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 30%;
+    gap: 20px;
+   
+}
+.game {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.game img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+.game p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+body.locked {
+    background-color: lightgray; 
+    pointer-events: none; }
+
